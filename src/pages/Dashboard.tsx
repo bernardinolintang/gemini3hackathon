@@ -14,6 +14,9 @@ import {
   TrendingUp,
   Target,
 } from "lucide-react";
+import MatchesTab from "@/components/dashboard/MatchesTab";
+import DocumentsTab from "@/components/dashboard/DocumentsTab";
+import SoulTab from "@/components/dashboard/SoulTab";
 
 const tabs = [
   { id: "home", label: "Home", icon: Home },
