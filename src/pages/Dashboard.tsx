@@ -114,6 +114,12 @@ const Dashboard = () => {
         return <HomeTab />;
       case "memory":
         return <MemoryTab />;
+      case "matches":
+        return <MatchesTab />;
+      case "documents":
+        return <DocumentsTab />;
+      case "soul":
+        return <SoulTab />;
       default: {
         const tab = tabs.find((t) => t.id === activeTab);
         return <PlaceholderTab title={tab?.label || ""} icon={tab?.icon || Home} />;
