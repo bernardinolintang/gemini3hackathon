@@ -14,6 +14,9 @@ import {
   TrendingUp,
   Target,
 } from "lucide-react";
+import MatchesTab from "@/components/dashboard/MatchesTab";
+import DocumentsTab from "@/components/dashboard/DocumentsTab";
+import SoulTab from "@/components/dashboard/SoulTab";
 
 const tabs = [
   { id: "home", label: "Home", icon: Home },
@@ -111,6 +114,12 @@ const Dashboard = () => {
         return <HomeTab />;
       case "memory":
         return <MemoryTab />;
+      case "matches":
+        return <MatchesTab />;
+      case "documents":
+        return <DocumentsTab />;
+      case "soul":
+        return <SoulTab />;
       default: {
         const tab = tabs.find((t) => t.id === activeTab);
         return <PlaceholderTab title={tab?.label || ""} icon={tab?.icon || Home} />;
